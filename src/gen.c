@@ -54,7 +54,6 @@
            "      <li>" ANCHOR(ACTIVE_MEDIA HREF(URL_MEDIA), TEXT_MEDIA) "</li>\n" \
            "      <li>" ANCHOR(ACTIVE_TRANS HREF(URL_TRANS), TEXT_TRANS) "</li>\n" \
            "      <li>" ANCHOR(ACTIVE_BLOG HREF(URL_BLOG), TEXT_BLOG) "</li>\n" \
-           "      <li>" ANCHOR(ACTIVE_CALENDAR HREF(URL_CALENDAR), TEXT_CALENDAR) "</li>\n" \
            "    </ul>"
 
 #define GITHUB_URL(USER, REPO) "https://github.com/" USER "/" REPO
