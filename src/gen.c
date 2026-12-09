@@ -4,7 +4,7 @@
 
 #define ME "RaspBella"
 
-#define OUTPUT_DIR "../docs"
+#define OUTPUT_DIR "docs"
 #define INDEX "/index.html"
 
 #define URL_HOME "/"
